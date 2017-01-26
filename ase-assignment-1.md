@@ -11,5 +11,9 @@
     b) Milestones 2
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Documentation/milestone2.PNG)
+     
+    C) Milestones 3
+
+![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Documentation/milestone3.PNG)
 
 
