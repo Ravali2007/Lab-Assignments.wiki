@@ -1,1 +1,3 @@
-Welcome to the Lab-Assignments wiki!
+1 ans) Class Diagram
+
+
