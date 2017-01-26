@@ -8,4 +8,8 @@
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Documentation/Milestone1.PNG)
 
+    b) Milestones 2
+
+![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Documentation/milestone2.PNG)
+
 
