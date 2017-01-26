@@ -24,4 +24,8 @@
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Documentation/issues.PNG)
 
+    Closed Issues
+
+![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Documentation/closed%20issues.PNG)
+
 
