@@ -41,7 +41,12 @@ After creating the account,user can login by providing correct email address and
 ![validpwd](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/ValidPwd.PNG)
 
 **SENTAPP**
- 
+
+ Sentigem provides sentiment analysis for English language text via a RESTful API.The computed sentiment polarity for the text passed. Can be one of three values:
+positive
+neutral
+negative
+
 **a)APP:**
 
 ![App](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Sentapp.PNG)
