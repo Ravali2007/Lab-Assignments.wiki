@@ -2,7 +2,7 @@
 
 
                                                Assignment 4
-                                       ## Sentiment Analysis Android APP 
+                                       (Sentiment Analysis Android APP) 
 
 **HOME PAGE**
 
@@ -14,15 +14,15 @@ Android Nexus 5 is used a emulator and below screenshot shows the home page
 
 Before logging in,user needs to create account(register) by providing Name,Email address,password and confirm password.After clicking on create account the page redirects to application interaction page.If the user clicks login,it redirects to login page.
 
-a)Signup:
+**a)Signup:**
 
 ![Signup](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Signup.PNG)
 
-b)Validating fields in signup:
+**b)Validating fields in signup:**
 
 ![Validsignup](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Signupvalid.PNG)
 
-c)Signup details:
+**c)Signup details:**
 
 ![details](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/SignupDetails.PNG)
 
@@ -30,11 +30,11 @@ c)Signup details:
 
 After creating the account,user can login by providing correct email address and password.
 
- a)Login:
+ **a)Login:**
 
 ![Login](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Login.PNG)
 
-b)Validating email and password:
+**b)Validating email and password:**
 
 ![ValidEmail](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/ValidEmail.PNG)
 
@@ -42,11 +42,11 @@ b)Validating email and password:
 
 **SENTAPP**
  
-a)APP:
+**a)APP:**
 
 ![App](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Sentapp.PNG)
 
-b)OUTPUT:
+**b)OUTPUT:**
 
 ![positive](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Positive.PNG)
 
