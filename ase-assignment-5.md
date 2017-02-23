@@ -16,6 +16,8 @@ In the Login page the user can Login by giving Email-id and Password.
 
 With Details:
 
+If the user doesn't have account then he has to click on 'Click here to register' link, which will be redirected to registration page. In the registration page the user can upload image from Camera/Library and he has to enter all the details such as Name,Email,Password,Address. If the user clicks on profile icon then the options Take Photo/Choose from Library options will be given to user.
+
 
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Screenshot_20170222-230522.png)
