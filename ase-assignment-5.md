@@ -1,5 +1,13 @@
 Assignment 5
 
+Objective
+
+The main aim of this tutorial is to develop a android application that contains Signup page with basic details such as First name, Last name, Image, Address etc.Image should be populated by using Camera or Gallery.Address should be populated using Location Manager. After Signup the home page should have a Map with Custom Marker i.e image from Signup form at current location.
+
+Software's/API Used
+
+Google Maps API, Android Studio
+
 SIGN UP:
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Screenshot_20170222-230405.png)
