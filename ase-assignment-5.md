@@ -36,4 +36,6 @@ User can upload photo either select from gallery or take a picture using the cam
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Screenshot_20170222-230726.png)
 
+Screenshots of Map Location along with the image selected:
+
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Capture.PNG)
