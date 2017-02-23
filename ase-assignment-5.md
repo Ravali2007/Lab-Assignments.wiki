@@ -25,6 +25,8 @@ If the user doesn't have account then he has to click on 'Click here to register
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Screenshot_20170222-230530.png)
 
+User can upload photo either select from gallery or take a picture using the camera.  
+
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Screenshot_20170222-230538.png)
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Screenshot_20170222-230551.png)
