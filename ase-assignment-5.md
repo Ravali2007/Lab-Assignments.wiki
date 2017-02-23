@@ -10,9 +10,13 @@ Google Maps API, Android Studio
 
 SIGN UP:
 
+In the Login page the user can Login by giving Email-id and Password.
+
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Screenshot_20170222-230405.png)
 
 With Details:
+
+
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Screenshot_20170222-230522.png)
 
