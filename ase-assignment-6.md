@@ -4,6 +4,8 @@
 
 Created a video player for the videos shot in 360 degreee view but in MONO format instead of over-under format. Here we see entire video in panaromic form if it is played by a normal video player but in VrView widget player plays this video providing user a 360 degree view and it tracks the head movement.
 
+![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/5.jpeg)
+
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/1.jpeg)
 
 ![](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/WhatsApp%20Image%202017-03-01%20at%2011.18.08%20PM.jpeg)
