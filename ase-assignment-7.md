@@ -50,6 +50,18 @@
 
 PHONE:
 
+**Index page:**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/index%20phn.PNG)
+
+**Login page:**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Login%20phn.PNG)
+
+**Register Page:**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register%20phn.PNG)
+
 **HOME PAGE**
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Home%20phn.PNG)
