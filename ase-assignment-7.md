@@ -50,11 +50,31 @@
 
 PHONE:
 
-HOME PAGE
+**HOME PAGE**
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Home%20phn.PNG)
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/home1phn.PNG)
+
+**Emotion analysis:**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/emotion%20analysis%20phn.PNG)
+
+**Speech to text:**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/speechtotxt%20phn.PNG)
+
+**Test Case 1:**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Test%20case%201.PNG)
+
+**Test Case 2:**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/test%20case%202.PNG)
+
+**Test Case 3:**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/test%20case%203.PNG)
 
 
 
