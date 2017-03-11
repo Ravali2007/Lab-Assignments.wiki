@@ -1,8 +1,34 @@
 # Assignment 7
 
-**Wireframes:**
+** Browser Wireframes:**
 
-![wireframes](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/wireframe%20r1.PNG)
+**Index Page:**
+
+![I](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Index%20Wireframe.PNG)
+
+**Login Page:**
+
+![L](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Login%20bro%20Wireframe.PNG)
+
+**Register Page:**
+
+![r](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register%20bro%20wireframe.PNG)
+
+**Mobile Application Wireframes:**
+
+**Index Page:**
+
+![ip](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Index%20phn%20Wireframe.PNG)
+
+**Login Page:**
+
+![Lp](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Login%20phn%20wireframe.PNG)
+
+**Register Page:**
+
+![rp](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register%20phn%20wireframe.PNG)
+
+# Implementation:
 
 **Index Page:**
 
