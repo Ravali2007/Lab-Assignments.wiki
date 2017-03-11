@@ -1,6 +1,6 @@
 # Assignment 7
 
-** Browser Wireframes:**
+# ** Browser Wireframes:**
 
 **Index Page:**
 
@@ -14,7 +14,7 @@
 
 ![r](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register%20bro%20wireframe.PNG)
 
-**Mobile Application Wireframes:**
+# **Mobile Application Wireframes:**
 
 **Index Page:**
 
