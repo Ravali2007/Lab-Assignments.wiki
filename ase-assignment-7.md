@@ -14,6 +14,10 @@
 
 ![r](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register%20bro%20wireframe.PNG)
 
+**Home Page:**
+
+![h](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Home%20bro%20wireframe.PNG)
+
 # **Mobile Application Wireframes:**
 
 **Index Page:**
@@ -27,6 +31,10 @@
 **Register Page:**
 
 ![rp](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register%20phn%20wireframe.PNG)
+
+**Home Page:**
+
+![hp](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Home%20phn%20wireframe.PNG)
 
 # Implementation:
 
