@@ -70,18 +70,19 @@ Mashup of Both Api is shown.By clicking the speech to text button user redirects
 
 ![s](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/speechtotext.PNG)
 
-Selecting of language:
+When user clicks on record button,it asks to allow access to microphone.
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/microphone%20access.PNG)
 
-When user clicks on record button,it asks to allow access to microphone.
+Selecting of language:
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/seleting%20lang.png)
 
-After allowing access,user can speak and the words are displayed in text box.
+After allowing access,user starts speak.
 
 ![r](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Recording.PNG)
 
+The spoken words are displayed in text box.
 
 ![b](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/recorded.PNG)
 
