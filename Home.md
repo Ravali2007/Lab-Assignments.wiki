@@ -18,7 +18,7 @@ Wikipage for Lab Assignment 6:
 
 Wikipage for Lab Assignment 7:
 
-![Assignment 7](https://github.com/Ravali2007/Lab-Assignments/wiki/ase-assignment-7)
+[Assignment 7](https://github.com/Ravali2007/Lab-Assignments/wiki/ase-assignment-7)
 
 
 
