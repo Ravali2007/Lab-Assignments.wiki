@@ -90,6 +90,8 @@ The spoken words are displayed in text box.
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/upload%20file.PNG)
 
+After selecting the video file,it displays the different emotions present in that video.
+
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/emotion%20analysis.PNG)
 
 # Mobile Implementation:
