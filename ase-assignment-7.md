@@ -36,7 +36,7 @@
 
 ![hp](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Home%20phn%20wireframe.PNG)
 
-# Implementation:
+# Browser Implementation:
 
 **Index Page:**
 
@@ -44,11 +44,15 @@
 
 **Register:**
 
+If the user doesnot have an account,he first registers by clicking on register button on home page.
+
 ![r](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/register%20success.PNG)
 
 ![r](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/registration%20failed.PNG)
 
 **Login Page:**
+
+After Registering user logins by giving user name and password. 
 
 ![login](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/login.PNG)
 
@@ -58,18 +62,23 @@
 
 **Home page:**
 
+Mashup of Both Api is shown.By clicking the speech to text button user redirects to Speech to text page.By clicking the emotion button user redirects to emotion analysis page
+
 ![home](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/home.PNG)
 
 **Speech to Text:**
 
 ![s](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/speechtotext.PNG)
 
+Selecting of language:
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/microphone%20access.PNG)
 
+When user clicks on record button,it asks to allow access to microphone.
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/seleting%20lang.png)
 
+After allowing access,user can speak and the words are displayed in text box.
 
 ![r](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Recording.PNG)
 
@@ -82,7 +91,9 @@
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/emotion%20analysis.PNG)
 
-PHONE:
+# Mobile Implementation:
+
+Implemented on mobile but their was no proper alignment
 
 **Index page:**
 
