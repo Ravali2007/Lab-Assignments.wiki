@@ -11,7 +11,9 @@
 
 **Barcode Scanner can read different code formats:**
 
-* QR Code
+*  Barcode   
+
+*  QR Code
 
 *  Data Matrix
 
@@ -25,7 +27,7 @@
 
 *  Code 138
 
-
+**Here I included the screenshots of Barcode and QR code.** 
 
 
 **Index Page:**
