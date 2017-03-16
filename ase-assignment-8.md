@@ -9,6 +9,24 @@
 
 **Added it using cordova plugin add https://github.com/phonegap/phonegap-plugin-barcodescanner.git**
 
+**Barcode Scanner can read different code formats:**
+
+*** QR Code**
+
+*** Data Matrix**
+
+*** UPC E**
+
+*** UPC A**
+
+*** EAN 8**
+
+*** EAN 13**
+
+*** Code 138**
+
+
+
 
 **Index Page:**
 
