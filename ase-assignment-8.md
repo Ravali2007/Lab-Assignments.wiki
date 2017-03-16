@@ -11,19 +11,19 @@
 
 **Barcode Scanner can read different code formats:**
 
-*** QR Code**
+* QR Code
 
-*** Data Matrix**
+*  Data Matrix
 
-*** UPC E**
+*  UPC E
 
-*** UPC A**
+*  UPC A
 
-*** EAN 8**
+*  EAN 8
 
-*** EAN 13**
+*  EAN 13
 
-*** Code 138**
+*  Code 138
 
 
 
