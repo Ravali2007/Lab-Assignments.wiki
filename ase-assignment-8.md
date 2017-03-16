@@ -27,7 +27,6 @@
 
 **Signup Page:**
 
-
 ![S](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/signup%20without%20details.PNG)
 
 ![S](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Signup.PNG)
@@ -40,6 +39,57 @@
 
 
 # **2.Deployed this application on android device where it scans the barcode.**
+
+**Application on Phone:**
+
+
+![1](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/1.png)
+
+
+**Index Page:**
+
+
+![2](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/2.png)
+
+
+**Login Page:**
+
+
+![3](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/3.png)
+
+
+**Signup Page:**
+
+
+![4](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/4.png)
+
+
+![5](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/5.png)
+
+
+**Home Page:**
+
+
+![6](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/6.png)
+
+
+      **Scanned QR Code:**
+
+
+![7](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/7.png)
+
+
+![8](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/8.png)
+ 
+
+      **Scanned Barcode:**
+
+
+![9](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/9.png)
+
+
+![10](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/10.png)
+
 
 
 # **3. Performed Yslow on the html pages.**
