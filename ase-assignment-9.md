@@ -9,18 +9,39 @@
 
 # Description
 
-There are two sides in this project.
+Below are the screen shots which describe the above given task:
 
-# 1. Server Side
+Initially, we need to start the server by using right click on the server.js file and click on run file
 
-The Server side contains three REST services
+![1](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/code1.PNG)
 
-One is for getting tags from an Image
+Once the server is started, we will run the client.js file same as above
 
-The second is for the classification of the tags returned into categories
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/code2.PNG)
 
-The third is for generating a Pie Chart for the classified data.
 
-# 2. Client Side
+When this file is successfully executed, open the link in the browser and access index.html via this URL launches the application as below
 
-The Client Side Contains HTML file for the design and implementation
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/r%20login1.PNG)
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/r%20outh.PNG)
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/r%20ldetails.PNG)
+
+When a user logs into the application, home page also runs on the same server and looks like
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/r%20home.PNG)
+
+JSON response for the created REST service
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/json.PNG)
+
+On integrating the results into the application, the results are shown as
+
+Search functionality displaying Mexican in Kansas City
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/search1.PNG)
+
+Similar search functionality for searching Makeup in Kansas City
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%209/documentation/search2.PNG)
