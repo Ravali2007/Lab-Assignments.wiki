@@ -5,7 +5,9 @@
 2.Use	this	REST	services	and	create	Web	Application	which	should	have	following	features:
 
 •Users can sign	up or login
+
 •After	signup/login,in	next page display all the users	and details of	user
+
 •Provide options for update or delete user data
 
 3.Deploy	your	application	on	to	Amazon	instance and share
