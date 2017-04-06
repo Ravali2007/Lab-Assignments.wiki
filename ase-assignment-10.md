@@ -12,6 +12,24 @@
 
 3.Deploy	your	application	on	to	Amazon	instance and share
 
+# CRUD Operations:
+
+**After inserting data into database:**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/insertdatadb.PNG)
+
+**After Updating**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/updatedatadb.PNG)
+
+**Before Deleting**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/before%20deleting.png)
+
+**After Deleting**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/deletedb2.PNG)
+
 
 # DEPLOYMENT TO AWS:
 
