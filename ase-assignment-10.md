@@ -12,15 +12,37 @@
 
 3.Deploy	your	application	on	to	Amazon	instance and share
 
+# Registration Page:
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/regpage.PNG)
+
 # CRUD Operations:
+
+**After registering home page appears which displays user details and user have options to update and delete**
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/displaying%20data.PNG)
 
 **After inserting data into database:**
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/insertdatadb.PNG)
 
-**After Updating**
+**Updating the details**
+
+Updating the 3rd field:
+
+![3](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/update3.PNG)
+
+Updating the 4th field:
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/update4.PNG)
+
+**After Updating,the results in database are**
 
 ![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/updatedatadb.PNG)
+
+After deleting 2feilds the page looks like:
+
+![a](https://github.com/Ravali2007/Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/delete%20details.PNG)
 
 **Before Deleting**
 
